@@ -1,0 +1,15 @@
+.DS_Store
+.env
+.env.*
+.venv/
+__pycache__/
+*.py[cod]
+*.pem
+*.key
+*.log
+/assistant_tasks/*
+!/assistant_tasks/tasks.py
+!/assistant_tasks/mcp-schemas.json
+node_modules/
+*.jsonl
+*.trace.json
